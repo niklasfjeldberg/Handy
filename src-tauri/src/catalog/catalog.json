@@ -2234,6 +2234,151 @@
       "default_quant": "Q5_K_M",
       "recommended": false,
       "recommended_rank": null
+    },
+    {
+      "id": "NbAiLab/nb-whisper-tiny",
+      "revision": "8b38492d0e4111d5d6ad825e979cb082a2da013a",
+      "slug": "nb-whisper-tiny",
+      "name": "NB-Whisper Tiny",
+      "architecture": "whisper",
+      "family": "whisper",
+      "parameters": "39M",
+      "description": "Norwegian speech-to-text (Bokmål/Nynorsk) from the National Library of Norway, based on Whisper Tiny.",
+      "base_model": "openai/whisper-tiny",
+      "license": "apache-2.0",
+      "language_count": 4,
+      "languages": ["no", "nb", "nn", "en"],
+      "capabilities": {
+        "streaming": false,
+        "translate": true,
+        "lang_detect": true,
+        "timestamps": "segment"
+      },
+      "speed_score": 100,
+      "accuracy_score": 61,
+      "files": [
+        {"filename": "ggml-model-q5_0.bin", "quant": "Q5_0", "size_bytes": 29875738, "sha256": "e5fb42192cdf31bea624a524d035e8895030b2bb4b31d4ea2a1ebf0ea8f57237"},
+        {"filename": "ggml-model.bin", "quant": "F16", "size_bytes": 77691730, "sha256": "2f9dd799ee36b6a9c8d642e9b1df8ecf2135efdd5a91b1d9ca0b3c0decda535f"}
+      ],
+      "default_quant": "Q5_0",
+      "recommended": false,
+      "recommended_rank": null
+    },
+    {
+      "id": "NbAiLab/nb-whisper-base",
+      "revision": "2ab372b6baa181a22f54f18030cae3703402c59e",
+      "slug": "nb-whisper-base",
+      "name": "NB-Whisper Base",
+      "architecture": "whisper",
+      "family": "whisper",
+      "parameters": "74M",
+      "description": "Norwegian speech-to-text (Bokmål/Nynorsk) from the National Library of Norway, based on Whisper Base.",
+      "base_model": "openai/whisper-base",
+      "license": "apache-2.0",
+      "language_count": 4,
+      "languages": ["no", "nb", "nn", "en"],
+      "capabilities": {
+        "streaming": false,
+        "translate": true,
+        "lang_detect": true,
+        "timestamps": "segment"
+      },
+      "speed_score": 99,
+      "accuracy_score": 71,
+      "files": [
+        {"filename": "ggml-model-q5_0.bin", "quant": "Q5_0", "size_bytes": 55295450, "sha256": "dcb9f3ab963cd288974c826c1519ff73b78b2372e80d388a6ce94f29c6a5b40f"},
+        {"filename": "ggml-model.bin", "quant": "F16", "size_bytes": 147951482, "sha256": "05fc04a7f16b634b99e0cbbe5e4e78a00469b834219e83df39ab4f8bca5c4b97"}
+      ],
+      "default_quant": "Q5_0",
+      "recommended": false,
+      "recommended_rank": null
+    },
+    {
+      "id": "NbAiLab/nb-whisper-small",
+      "revision": "e9bb5cb83cb74c96239fd506163aa97cff2fce4c",
+      "slug": "nb-whisper-small",
+      "name": "NB-Whisper Small",
+      "architecture": "whisper",
+      "family": "whisper",
+      "parameters": "244M",
+      "description": "Norwegian speech-to-text (Bokmål/Nynorsk) from the National Library of Norway, based on Whisper Small.",
+      "base_model": "openai/whisper-small",
+      "license": "apache-2.0",
+      "language_count": 4,
+      "languages": ["no", "nb", "nn", "en"],
+      "capabilities": {
+        "streaming": false,
+        "translate": true,
+        "lang_detect": true,
+        "timestamps": "segment"
+      },
+      "speed_score": 78,
+      "accuracy_score": 80,
+      "files": [
+        {"filename": "ggml-model-q5_0.bin", "quant": "Q5_0", "size_bytes": 175209680, "sha256": "2a9025afb6e825fc4ae6a46671e0cb2f43e62f1dec87270deea6fe61b5285a20"},
+        {"filename": "ggml-model.bin", "quant": "F16", "size_bytes": 487601984, "sha256": "a0fc1555f5bd51044b0ea88bb9b7891e1ee331a8087eddb0afc3a05839db48ab"}
+      ],
+      "default_quant": "Q5_0",
+      "recommended": false,
+      "recommended_rank": null
+    },
+    {
+      "id": "NbAiLab/nb-whisper-medium",
+      "revision": "0ed074d5985bd56ca4140159a9dbffbc3fb5117e",
+      "slug": "nb-whisper-medium",
+      "name": "NB-Whisper Medium",
+      "architecture": "whisper",
+      "family": "whisper",
+      "parameters": "769M",
+      "description": "Norwegian speech-to-text (Bokmål/Nynorsk) from the National Library of Norway, based on Whisper Medium.",
+      "base_model": "openai/whisper-medium",
+      "license": "apache-2.0",
+      "language_count": 4,
+      "languages": ["no", "nb", "nn", "en"],
+      "capabilities": {
+        "streaming": false,
+        "translate": true,
+        "lang_detect": true,
+        "timestamps": "segment"
+      },
+      "speed_score": 42,
+      "accuracy_score": 84,
+      "files": [
+        {"filename": "ggml-model-q5_0.bin", "quant": "Q5_0", "size_bytes": 539212484, "sha256": "18733de634af639a43b0f8c5f5a2ea0920de4c5b32a5570ec130981581c0e5e7"},
+        {"filename": "ggml-model.bin", "quant": "F16", "size_bytes": 1533763076, "sha256": "f73141401d203ee77fc7ddf7bf97926a8a85fe85faa6066a6920e4815f48a73d"}
+      ],
+      "default_quant": "Q5_0",
+      "recommended": false,
+      "recommended_rank": null
+    },
+    {
+      "id": "NbAiLab/nb-whisper-large",
+      "revision": "8c6249fdeeb4dcd05e5735a4c39640607eb6e4ac",
+      "slug": "nb-whisper-large",
+      "name": "NB-Whisper Large",
+      "architecture": "whisper",
+      "family": "whisper",
+      "parameters": "1.5B",
+      "description": "Norwegian speech-to-text (Bokmål/Nynorsk) from the National Library of Norway, based on Whisper Large.",
+      "base_model": "openai/whisper-large",
+      "license": "apache-2.0",
+      "language_count": 4,
+      "languages": ["no", "nb", "nn", "en"],
+      "capabilities": {
+        "streaming": false,
+        "translate": true,
+        "lang_detect": true,
+        "timestamps": "segment"
+      },
+      "speed_score": 23,
+      "accuracy_score": 85,
+      "files": [
+        {"filename": "ggml-model-q5_0.bin", "quant": "Q5_0", "size_bytes": 1081140203, "sha256": "feb5951ae694a62cfeb81fb501f6cfa8cc50d96bcddb1e4e8215f7006bac23a2"},
+        {"filename": "ggml-model.bin", "quant": "F16", "size_bytes": 3095033483, "sha256": "0f2f66f22e11a7c7da3c582d8e5c89cb2c0011753ba9c7c9731e320a4ba33e76"}
+      ],
+      "default_quant": "Q5_0",
+      "recommended": false,
+      "recommended_rank": null
     }
   ]
 }
